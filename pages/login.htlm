@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Login | Origin SL</title>
+
+    <link rel="stylesheet" href="../css/login.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+      .login-feedback {
+        font-size: 0.875rem;
+        margin-bottom: 14px;
+        min-height: 20px;
+        border-radius: 8px;
+        padding: 0;
+        display: none;
+      }
+
+      .login-feedback.error {
+        display: block;
+        padding: 10px 12px;
+        background-color: #fef3f2;
+        color: #b42318;
+        border: 1px solid #fecdca;
+      }
+
+      .login-feedback.success {
+        display: block;
+        padding: 10px 12px;
+        background-color: #ecfdf3;
+        color: #067647;
+        border: 1px solid #abefc6;
+      }
+
+      .password-field-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      .password-field-wrapper input {
+        width: 100%;
+        padding-right: 44px;
+      }
+
+      .toggle-password-btn {
+        position: absolute;
+        right: 12px;
+        background: transparent;
+        border: none;
+        color: #5c6861;
+        cursor: pointer;
+        padding: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .toggle-password-btn:hover {
+        color: #145c3c;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="login-container">
+      <!-- LEFT SECTION -->
+
+      <section class="welcome-section">
+        <!-- Logo -->
+
+        <a href="./about.html" class="logo">
+          <div class="logo">
+            <div class="logo-icon">
+              <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+
+            <span>Origin SL</span>
+          </div>
+        </a>
+
+        <!-- Welcome Content -->
+
+        <div class="welcome-content">
+          <h1>Welcome back</h1>
+
+          <p class="welcome-description">
+            See your details and every person you've registered, all in one
+            place.
+          </p>
+
+          <!-- Benefits -->
+
+          <div class="benefits">
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Register from your phone or laptop</span>
+            </div>
+
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Track your application</span>
+            </div>
+
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Get an SMS when it's ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate Illustration -->
+
+        <div class="certificate-wrapper">
+          <div class="certificate">
+            <div class="certificate-heading">CERTIFICATE OF BIRTH</div>
+
+            <div class="certificate-line"></div>
+            <div class="certificate-line short"></div>
+            <div class="certificate-line"></div>
+
+            <div class="certificate-seal">
+              <i class="fa-solid fa-award"></i>
+            </div>
+          </div>
+
+          <div class="certificate-status">
+            <i class="fa-solid fa-circle-check"></i>
+            Ready for collection
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT SECTION -->
+
+      <section class="form-section">
+        <div class="login-form-container">
+          <h2>Log in</h2>
+
+          <p class="form-description">
+            Use your NIN or phone number and your password.
+          </p>
+
+          <form id="login-form" action="./dashboard.html" method="get" novalidate>
+            <div
+              id="login-feedback"
+              class="login-feedback"
+              role="alert"
+              aria-live="polite"
+            ></div>
+
+            <!-- Phone Number -->
+
+            <div class="input-group">
+              <label for="phone"> NIN or phone number </label>
+
+              <input
+                type="text"
+                id="phone"
+                name="phone"
+                placeholder="e.g. 76XXXXXXX"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <!-- Password -->
+
+            <div class="input-group">
+              <label for="password"> Password </label>
+
+              <div class="password-field-wrapper">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Enter your password"
+                  autocomplete="current-password"
+                  required
+                />
+
+                <button
+                  type="button"
+                  id="toggle-password"
+                  class="toggle-password-btn"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Login Button -->
+              <a href="./dashbaord.html" class="login-button"></a>
+
+            <button type="submit" id="login-btn" class="login-button">
+              Login
+            </button>
+          </form>
+
+          <!-- Register Link -->
+
+          <p class="register-link">
+            New here?
+            <a href="./register.html">Create an account</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const form = document.getElementById("login-form");
+        const phoneInput = document.getElementById("phone");
+        const passwordInput = document.getElementById("password");
+        const toggleBtn = document.getElementById("toggle-password");
+        const submitBtn = document.getElementById("login-btn");
+        const feedbackEl = document.getElementById("login-feedback");
+
+        function setFeedback(type, message) {
+          feedbackEl.className = "login-feedback " + type;
+          feedbackEl.textContent = message;
+        }
+
+        function clearFeedback() {
+          feedbackEl.className = "login-feedback";
+          feedbackEl.textContent = "";
+        }
+
+        if (toggleBtn && passwordInput) {
+          toggleBtn.addEventListener("click", function () {
+            const isPassword = passwordInput.type === "password";
+            passwordInput.type = isPassword ? "text" : "password";
+            toggleBtn.setAttribute("aria-pressed", String(isPassword));
+            toggleBtn.setAttribute(
+              "aria-label",
+              isPassword ? "Hide password" : "Show password"
+            );
+
+            const icon = toggleBtn.querySelector("i");
+            if (icon) {
+              icon.className = isPassword
+                ? "fa-regular fa-eye-slash"
+                : "fa-regular fa-eye";
+            }
+          });
+        }
+
+        [phoneInput, passwordInput].forEach(function (input) {
+          if (input) {
+            input.addEventListener("input", clearFeedback);
+          }
+        });
+
+        if (form) {
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const identifier = phoneInput.value.trim();
+            const password = passwordInput.value;
+
+            if (!identifier) {
+              setFeedback("error", "Please enter your NIN or phone number.");
+              phoneInput.focus();
+              return;
+            }
+
+            if (identifier.length < 6) {
+              setFeedback(
+                "error",
+                "Enter a valid NIN or phone number (at least 6 characters)."
+              );
+              phoneInput.focus();
+              return;
+            }
+
+            if (!password) {
+              setFeedback("error", "Please enter your password.");
+              passwordInput.focus();
+              return;
+            }
+
+            if (password.length < 6) {
+              setFeedback(
+                "error",
+                "Password must be at least 6 characters long."
+              );
+              passwordInput.focus();
+              return;
+            }
+
+            setFeedback("success", "Signing you in to Origin SL...");
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Logging in...";
+
+            try {
+              sessionStorage.setItem(
+                "originSlAuthUser",
+                JSON.stringify({
+                  identifier: identifier,
+                  loggedInAt: new Date().toISOString(),
+                })
+              );
+            } catch (err) {
+              // Ignore storage errors
+            }
+
+            window.location.href = "./dashboard.html";
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

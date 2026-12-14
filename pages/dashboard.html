@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Origin SL</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!--  SIDEBAR  -->
+
+        <aside class="sidebar">
+
+            <!-- Logo -->
+
+            <a href="../pages/about.html" class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+
+                <span>Origin SL</span>
+
+            </a>
+
+
+            <!-- Navigation -->
+
+            <nav class="sidebar-nav">
+
+                <a href="./dashboard.html" class="nav-link active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="people.html" class="nav-link">
+                    <i class="fa-solid fa-users"></i>
+                    <span>People</span>
+                </a>
+
+                <a href="../pages/addperson.html" class="nav-link">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Add a person</span>
+                </a>
+
+                <a href="../pages/login.html" class="nav-link">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Profile</span>
+                </a>
+
+            </nav>
+
+
+            <!-- Logout -->
+
+            <div class="sidebar-bottom">
+
+                <a href="login.html" class="nav-link logout">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!--  MAIN CONTENT  -->
+
+        <main class="main-content">
+
+            <!-- Dashboard Header -->
+
+            <header class="dashboard-header">
+
+                <div class="welcome-text">
+
+                    <h1>Hello, Group 4 BIT1101 Semester 3</h1>
+
+                    <p>
+                        Manage your family's birth certificate records.
+                    </p>
+
+                </div>
+
+                <a href="../pages/addperson.html" class="add-person-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Add a person
+                </a>
+
+            </header>
+
+
+            <!--  STATISTICS  -->
+
+            <section class="stats-grid">
+
+                <!-- People Added -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon people-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div class="stat-info">
+
+                        <h2 id="stat-people-added">5</h2>
+                        <p>People added</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Ready for Collection -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon ready-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+
+                    <div class="stat-info">
+
+                        <h2 id="stat-ready">1</h2>
+                        <p>Ready for collection</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- In Progress -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon progress-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <div class="stat-info">
+
+                        <h2 id="stat-in-progress">2</h2>
+                        <p>In progress</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!--  DASHBOARD BODY  -->
+
+            <section class="dashboard-body">
+
+
+                <!-- PEOPLE SECTION -->
+
+                <div class="people-section" id="people-section">
+
+                    <h3>People you've added</h3>
+
+
+                    <!-- Person One -->
+
+                    <div class="person-card">
+
+                        <div class="person-avatar">
+                            JGN
+                        </div>
+
+                        <div class="person-details">
+
+                            <h4>Jeneba Gbrile Njai</h4>
+
+                            <p>Born 04 Mar 2026</p>
+
+                        </div>
+
+                        <span class="status ready">
+                            Ready
+                        </span>
+
+                    </div>
+
+
+                    <!-- Person Two -->
+
+                    <div class="person-card">
+
+                        <div class="person-avatar">
+                            BP
+                        </div>
+
+                        <div class="person-details">
+
+                            <h4>Bishop Pactrick</h4>
+
+                            <p>Born 11 Feb 2026</p>
+
+                        </div>
+
+                        <span class="status reviewing">
+                            Under review
+                        </span>
+
+                    </div>
+
+
+                    <!-- Person Three -->
+
+                    <div class="person-card">
+
+                        <div class="person-avatar">
+                            IK
+                        </div>
+
+                        <div class="person-details">
+
+                            <h4>Ibrahim Kamara</h4>
+
+                            <p>Born 19 Jan 2025</p>
+
+                        </div>
+
+                        <span class="status reviewing">
+                            Under review
+                        </span>
+
+                    </div>
+
+
+                    <!-- Person Four -->
+
+                    <div class="person-card">
+
+                        <div class="person-avatar">
+                            IK
+                        </div>
+
+                        <div class="person-details">
+
+                            <h4>Imran Kandeh</h4>
+
+                            <p>Born 02 Aug 2024</p>
+
+                        </div>
+
+                        <span class="status submitted">
+                            Submitted
+                        </span>
+
+                    </div>
+
+
+                    <!-- Person Five -->
+
+                    <div class="person-card">
+
+                        <div class="person-avatar">
+                            AY
+                        </div>
+
+                        <div class="person-details">
+
+                            <h4>Angella Yankuba</h4>
+
+                            <p>Born 29 Dec 2025</p>
+
+                        </div>
+
+                        <span class="status submitted">
+                            Submitted
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT INFORMATION SECTION -->
+
+                <div class="right-information">
+
+
+                    <!-- My Details -->
+
+                    <div class="information-card">
+
+                        <h3>My details</h3>
+
+                        <div class="detail-item">
+
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+
+                            <div class="detail-text">
+
+                                <span>NIN</span>
+
+                                <strong>7KQ2M9XD</strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="detail-item">
+
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+
+                            <div class="detail-text">
+
+                                <span>Phone</span>
+
+                                <strong>+232 78 563424</strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Collection Point -->
+
+                    <div class="collection-card">
+
+                        <div class="collection-heading">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <h3>Collection point</h3>
+
+                        </div>
+
+                        <p>
+                            NCRA, Freetown. Bring your ID
+                            and the reference number when your SMS arrives.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script>
+      (function () {
+        const SUBMISSIONS_KEY = "originSlSubmissions";
+        const peopleSection = document.getElementById("people-section");
+        const peopleAddedEl = document.getElementById("stat-people-added");
+        const inProgressEl = document.getElementById("stat-in-progress");
+
+        function getInitials(fullName) {
+          if (!fullName) return "NA";
+          const parts = fullName.trim().split(/\s+/);
+          return parts
+            .slice(0, 3)
+            .map((part) => part[0].toUpperCase())
+            .join("");
+        }
+
+        function createPersonCard(record) {
+          const card = document.createElement("div");
+          card.className = "person-card";
+
+          const avatar = document.createElement("div");
+          avatar.className = "person-avatar";
+          avatar.textContent = getInitials(record.fullName);
+
+          const details = document.createElement("div");
+          details.className = "person-details";
+
+          const heading = document.createElement("h4");
+          heading.textContent = record.fullName || "Unnamed Person";
+
+          const subtext = document.createElement("p");
+          const dobPart = record.dob ? `Born ${record.dob}` : "Birth date pending";
+          const extraPart = record.pob ? ` · ${record.pob}` : "";
+          const refPart = record.refCode ? ` · Ref: ${record.refCode}` : "";
+          subtext.textContent = `${dobPart}${extraPart}${refPart}`;
+
+          details.appendChild(heading);
+          details.appendChild(subtext);
+
+          const statusBadge = document.createElement("span");
+          statusBadge.className = "status submitted";
+          statusBadge.textContent = record.status || "Submitted";
+
+          card.appendChild(avatar);
+          card.appendChild(details);
+          card.appendChild(statusBadge);
+
+          return card;
+        }
+
+        let submissions = [];
+        try {
+          submissions = JSON.parse(localStorage.getItem(SUBMISSIONS_KEY)) || [];
+        } catch (err) {
+          submissions = [];
+        }
+
+        if (!Array.isArray(submissions) || submissions.length === 0) return;
+
+        const headingEl = peopleSection ? peopleSection.querySelector("h3") : null;
+        // Render in reverse so the newest submission ends up right below the heading
+        [...submissions].reverse().forEach((record) => {
+          const card = createPersonCard(record);
+          if (headingEl && headingEl.nextSibling) {
+            peopleSection.insertBefore(card, headingEl.nextSibling);
+          } else if (peopleSection) {
+            peopleSection.appendChild(card);
+          }
+        });
+
+        const basePeopleCount = 5;
+        const baseInProgressCount = 2;
+
+        if (peopleAddedEl) {
+          peopleAddedEl.textContent = String(basePeopleCount + submissions.length);
+        }
+
+        if (inProgressEl) {
+          inProgressEl.textContent = String(baseInProgressCount + submissions.length);
+        }
+      })();
+    </script>
+
+</body>
+</html>

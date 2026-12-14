@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Create Account | Origin SL</title>
+
+    <link rel="stylesheet" href="../css/login.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+      .register-feedback {
+        font-size: 0.875rem;
+        margin-bottom: 14px;
+        min-height: 20px;
+        border-radius: 8px;
+        padding: 0;
+        display: none;
+      }
+
+      .register-feedback.error {
+        display: block;
+        padding: 10px 12px;
+        background-color: #fef3f2;
+        color: #b42318;
+        border: 1px solid #fecdca;
+      }
+
+      .register-feedback.success {
+        display: block;
+        padding: 10px 12px;
+        background-color: #ecfdf3;
+        color: #067647;
+        border: 1px solid #abefc6;
+      }
+
+      .password-field-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      .password-field-wrapper input {
+        width: 100%;
+        padding-right: 44px;
+      }
+
+      .toggle-password-btn {
+        position: absolute;
+        right: 12px;
+        background: transparent;
+        border: none;
+        color: #5c6861;
+        cursor: pointer;
+        padding: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .toggle-password-btn:hover {
+        color: #145c3c;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="login-container">
+      <!-- LEFT SECTION -->
+
+      <section class="welcome-section">
+        <a href="./about.html" class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-file-circle-check"></i>
+          </div>
+
+          <span>Origin SL</span>
+        </a>
+
+        <div class="welcome-content">
+          <h1>Create your account</h1>
+
+          <p class="welcome-description">
+            Set up your parent or guardian account to start birth registrations
+            and follow updates in one place[cite: 1, 7].
+          </p>
+
+          <div class="benefits">
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Start registration from home without long queues[cite: 1, 7]</span>
+            </div>
+
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Keep children and family records organized[cite: 1]</span>
+            </div>
+
+            <div class="benefit">
+              <i class="fa-solid fa-check"></i>
+              <span>Receive updates when your certificate is ready[cite: 1, 5]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="certificate-wrapper">
+          <div class="certificate">
+            <div class="certificate-heading">CERTIFICATE OF BIRTH</div>
+
+            <div class="certificate-line"></div>
+            <div class="certificate-line short"></div>
+            <div class="certificate-line"></div>
+
+            <div class="certificate-seal">
+              <i class="fa-solid fa-award"></i>
+            </div>
+          </div>
+
+          <div class="certificate-status">
+            <i class="fa-solid fa-circle-check"></i>
+            Simple step-by-step setup
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT SECTION -->
+
+      <section class="form-section">
+        <div class="login-form-container">
+          <h2>Create an account</h2>
+
+          <p class="form-description">
+            Enter your personal details to create your Origin SL profile[cite: 1, 7].
+          </p>
+
+          <form id="register-form" action="./dashboard.html" method="POST" novalidate>
+            <div
+              id="register-feedback"
+              class="register-feedback"
+              role="alert"
+              aria-live="polite"
+            ></div>
+
+            <div class="input-group">
+              <label for="full-name">Full name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="full_name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="nin-phone">NIN or phone number</label>
+              <input
+                type="text"
+                id="nin-phone"
+                name="nin_phone"
+                placeholder="e.g. 76XXXXXXX or NIN"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="reg-password">Password</label>
+              <div class="password-field-wrapper">
+                <input
+                  type="password"
+                  id="reg-password"
+                  name="password"
+                  placeholder="Create a password (min. 6 characters)"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  id="toggle-reg-password"
+                  class="toggle-password-btn"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="confirm-password">Confirm password</label>
+              <input
+                type="password"
+                id="confirm-password"
+                name="confirm_password"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                required
+              />
+            </div>
+
+            <button type="submit" id="register-btn" class="login-button">
+              Create account
+            </button>
+          </form>
+
+          <p class="register-link">
+            Already have an account?
+            <a href="./login.html">Log in</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const form = document.getElementById("register-form");
+        const nameInput = document.getElementById("full-name");
+        const idInput = document.getElementById("nin-phone");
+        const passwordInput = document.getElementById("reg-password");
+        const confirmInput = document.getElementById("confirm-password");
+        const toggleBtn = document.getElementById("toggle-reg-password");
+        const submitBtn = document.getElementById("register-btn");
+        const feedbackEl = document.getElementById("register-feedback");
+
+        function setFeedback(type, message) {
+          feedbackEl.className = "register-feedback " + type;
+          feedbackEl.textContent = message;
+        }
+
+        function clearFeedback() {
+          feedbackEl.className = "register-feedback";
+          feedbackEl.textContent = "";
+        }
+
+        if (toggleBtn && passwordInput) {
+          toggleBtn.addEventListener("click", function () {
+            const isPassword = passwordInput.type === "password";
+            passwordInput.type = isPassword ? "text" : "password";
+            toggleBtn.setAttribute("aria-pressed", String(isPassword));
+            toggleBtn.setAttribute(
+              "aria-label",
+              isPassword ? "Hide password" : "Show password"
+            );
+
+            const icon = toggleBtn.querySelector("i");
+            if (icon) {
+              icon.className = isPassword
+                ? "fa-regular fa-eye-slash"
+                : "fa-regular fa-eye";
+            }
+          });
+        }
+
+        [nameInput, idInput, passwordInput, confirmInput].forEach(function (input) {
+          if (input) {
+            input.addEventListener("input", clearFeedback);
+          }
+        });
+
+        if (form) {
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const fullName = nameInput.value.trim();
+            const identifier = idInput.value.trim();
+            const password = passwordInput.value;
+            const confirmPassword = confirmInput.value;
+
+            if (!fullName) {
+              setFeedback("error", "Please enter your full name.");
+              nameInput.focus();
+              return;
+            }
+
+            if (!identifier || identifier.length < 6) {
+              setFeedback(
+                "error",
+                "Please enter a valid NIN or phone number (at least 6 characters)."
+              );
+              idInput.focus();
+              return;
+            }
+
+            if (!password || password.length < 6) {
+              setFeedback(
+                "error",
+                "Password must be at least 6 characters long."
+              );
+              passwordInput.focus();
+              return;
+            }
+
+            if (password !== confirmPassword) {
+              setFeedback("error", "Passwords do not match.");
+              confirmInput.focus();
+              return;
+            }
+
+            setFeedback("success", "Account created! Redirecting to your dashboard...");
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Creating account...";
+
+            try {
+              const newAccount = {
+                fullName: fullName,
+                identifier: identifier,
+                createdAt: new Date().toISOString(),
+              };
+              localStorage.setItem("originSlAccount", JSON.stringify(newAccount));
+              sessionStorage.setItem("originSlAuthUser", JSON.stringify(newAccount));
+            } catch (err) {
+              // Ignore storage errors
+            }
+
+            setTimeout(function () {
+              window.location.href = "./dashboard.html";
+            }, 500);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
