@@ -21,7 +21,7 @@
 4. [Target Users and Persona](#target-users-and-persona)
 5. [Requirements](#requirements)
 6. [Information Architecture](#information-architecture)
-7. [Screenshots](#screenshots)
+7. [Project Structure](#project-structure)
 8. [Design System](#design-system)
 9. [Built With](#built-with)
 10. [Live Demo and Video](#live-demo)
@@ -34,7 +34,8 @@
 17. [Documentation](#documentation)
 18. [References](#references)
 19. [Acknowledgments](#acknowledgments)
-20. [License](#license)
+20. [Contributing](#contributing)
+21. [License](#license)
 
 ## Project Goals
 
@@ -165,7 +166,7 @@ Usability testing with real parents and guardians is the recommended next step.
 ```
 Origin SL (website root)
 ├── Public information
-│   ├── Home ............................ index.html
+│   ├── Home ............................ index.html (repository root)
 │   ├── About Us ........................ about.html
 │   ├── Services ........................ services.html
 │   ├── Eligibility ..................... (file name not yet stated)
@@ -180,6 +181,8 @@ Origin SL (website root)
     ├── Add a Person .................... add-person.html
     └── Profile ......................... profile.html
 ```
+
+Page files other than `index.html` are in the `pages/` folder. Confirm the exact file names when the team checks the links.
 
 ### Navigation patterns
 
@@ -206,23 +209,16 @@ The sidebar and wizard header reduce choice once a user is inside the portal, so
 
 The storage mechanism used by the prototype is not documented and is not claimed.
 
-## Screenshots
+## Project Structure
 
-### Mobile screens
-
-| Home (mobile) | Dashboard (mobile) |
-|---|---|
-| ![Origin SL home page on mobile](assets/images/home-page-mobile.jpg) | ![Origin SL dashboard on mobile](assets/images/dashboard-mobile.jpg) |
-
-### Desktop screens
-
-![Origin SL home page on desktop](assets/images/home-page-desktop.jpg)
-
-| Log In | Dashboard | Add a Person (Step 1) |
-|---|---|---|
-| ![Log In page](assets/images/login-page-desktop.jpg) | ![Dashboard](assets/images/dashboard-desktop.jpg) | ![Add a Person, Step 1](assets/images/add-person-step1-desktop.jpg) |
-
-Screenshots show sample data only. The statistics on the Home page (850+, 50+, 15+) are illustrative, not real operational figures.
+```
+Group_4_BIT1101_Semester_3_Webdesign_Final_Project/
+├── index.html        Home page
+├── README.md         This file
+├── LICENSE           MIT licence
+├── css/              Stylesheets
+└── pages/            Other website pages (Log In, Dashboard, Add a Person, and so on)
+```
 
 ## Design System
 
@@ -234,7 +230,7 @@ Screenshots show sample data only. The statistics on the Home page (850+, 50+, 1
 | Dashboard sidebar green | `#0E3F2A` | Sidebar navigation in the portal |
 | Gold accent | `#E5B84B` | Logo icon, check icons, highlights |
 | White | `#FFFFFF` | Text on green; card and input surfaces |
-| Warm off-white | `#F7F5ED` | Form panel background (sampled from the login screenshot) |
+| Warm off-white | `#F7F5ED` | Form panel background |
 
 ### Contrast checks (WCAG 2.1, calculated by the team)
 
