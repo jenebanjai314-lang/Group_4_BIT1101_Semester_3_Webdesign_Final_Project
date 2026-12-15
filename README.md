@@ -339,6 +339,13 @@ This is an academic prototype. The following are **pending verification** and sh
 - Figma wireframes (desktop) and the typography specimen and UI component sheet
 - Screenshots of the Create Account, People, Profile and Eligibility (desktop) pages, and Steps 2 and 3 of the form
 
+
+## SCREENSHOTS
+<img width="1920" height="2632" alt="Contact-Page Origin SL" src="https://github.com/user-attachments/assets/352ab361-da42-4701-b76c-7307f94448d5" />
+<img width="1920" height="4165" alt="Home-P<img width="1920" height="3858" alt="FAQ-Page " src="https://github.com/user-attachments/assets/24955236-8352-4eee-b573-b8dd54a3840c" />
+age Origin SL" src="https://github.com/user-attachments/assets/b40e8a7b-80fc-453f-9e63-5864fce75b54" />
+
+
 ## Limitations
 
 - The project is a front-end prototype using sample data.
