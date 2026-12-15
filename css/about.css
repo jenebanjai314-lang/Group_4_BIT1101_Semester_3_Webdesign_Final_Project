@@ -1003,3 +1003,244 @@ button,
 img {
   transition: all 0.3s ease;
 }
+
+
+/* =========================================================
+   RESPONSIVE ENHANCEMENTS (DESKTOP, TABLET & MOBILE)
+   ========================================================= */
+
+/* 1. Large & Medium Desktops / Small Laptops (1024px - 1280px) */
+@media (max-width: 1280px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .hero {
+    padding: 35px 40px;
+  }
+
+  .about-section,
+  .mission-vision,
+  .benefits {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* 2. Tablets & Small Laptops (max-width: 900px) */
+@media (max-width: 900px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .nav-container {
+    justify-content: space-between;
+    row-gap: 15px;
+  }
+
+  .navbar {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding-top: 10px;
+    border-top: 1px solid rgba(23, 77, 58, 0.1);
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 30px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content p {
+    margin: 0 auto;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 10px;
+  }
+
+  .certificate-card {
+    right: 0;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 35px 10px 25px;
+  }
+
+  .about-image {
+    height: 280px;
+  }
+
+  .mission-vision {
+    padding: 10px 10px 25px;
+  }
+
+  .benefits {
+    padding: 10px 10px 25px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 0;
+  }
+
+  .benefit-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .benefit-item:nth-child(3),
+  .benefit-item:nth-child(4) {
+    border-top: 1px solid #d6ded4;
+    padding-top: 18px;
+  }
+
+  .cta-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 25px;
+  }
+
+  /* Fix Footer Grid on Tablet */
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 24px;
+  }
+
+  .footer-brand {
+    grid-column: span 2;
+  }
+
+  .footer-column,
+  .footer-column:last-child {
+    grid-column: span 1;
+  }
+}
+
+/* 3. Mobile Devices (max-width: 650px) */
+@media (max-width: 650px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .navbar {
+    order: 0;
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .hero {
+    padding: 28px 20px;
+  }
+
+  .hero-image {
+    height: 220px;
+  }
+
+  .image-circle {
+    width: 200px;
+    height: 200px;
+    right: 15px;
+  }
+
+  .certificate-card {
+    width: 115px;
+    right: 5px;
+    top: 45px;
+    padding: 10px;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 10px 0 25px;
+  }
+
+  .about-section,
+  .benefits {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Fix Footer Grid on Mobile */
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .footer-brand,
+  .footer-column,
+  .footer-column:last-child {
+    grid-column: span 1;
+  }
+
+  .footer-logo,
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-brand p {
+    margin: 0 auto 16px;
+  }
+
+  .footer-column ul li {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+/* 4. Small Mobile Devices (max-width: 420px) */
+@media (max-width: 420px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 10px 15px;
+  }
+
+  .benefit-item {
+    border-right: none;
+    border-bottom: 1px solid #d6ded4;
+    padding: 18px 10px;
+  }
+
+  .benefit-item:nth-child(3),
+  .benefit-item:nth-child(4) {
+    border-top: none;
+  }
+
+  .benefit-item:last-child {
+    border-bottom: none;
+  }
+
+  .certificate-card {
+    width: 105px;
+    right: 0;
+    padding: 8px;
+  }
+
+  .certificate-card h4 {
+    font-size: 11px;
+  }
+
+  .verified {
+    font-size: 10px;
+  }
+}
